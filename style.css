@@ -1,60 +1,120 @@
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: aquamarine;
     padding: 30px;
+    background-color: #f3f6fb;
+    color: #333;
 }
+
 .container {
-max-width: 1100px;
-margin: auto;
-background: blueviolet;
-padding: 30px;
-border-radius: 10px;
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
+
 h1 {
     text-align: center;
-    color: brown;
+    color: #1e3a5f;
+    margin-bottom: 25px;
 }
-h2{
-    color: #333;
+
+
+h2 {
+    color: #243b53;
     margin-top: 30px;
+    border-bottom: 2px solid #e5eaf0;
+    padding-bottom: 10px;
 }
+
 form {
     display: grid;
     gap: 12px;
 }
-label
-{
+
+label {
     font-weight: bold;
+    color: #334155;
 }
+
 input, select {
     padding: 12px;
-    border: 1px solid #cccccc;
-    border-radius: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
 }
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+
 button {
-    padding: 12px;
-    background-color: black;
-    color: green;
+    padding: 10px 16px;
+    background-color: #2563eb;
+    color: white;
     border: none;
-    border-radius: 5px;
+    border-radius: 6px;
     cursor: pointer;
+    font-weight: bold;
+    margin: 3px;
 }
-button:hover
-{background-color: aqua;
+
+button:hover {
+    background-color: #1d4ed8;
 }
-table
-{width: 100%;
-border-collapse: collapse;
-margin-top: 20px;
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
 }
-th, td {
-    border: 1px solid gray;
-    padding: 10px;
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 14px;
     text-align: left;
-    th {background-color: blanchedalmond;}
-    color: rgb(102, 38, 38);
 }
-.delete-btn
-{background-color: blue;
+
+td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px;
+    color: #475569;
+}
+
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+#searchInput, #departmentFilter {
+    margin-top: 10px;
+    margin-right: 10px;
+    min-width: 200px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
 }
