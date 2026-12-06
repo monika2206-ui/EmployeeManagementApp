@@ -6,7 +6,7 @@
  "scripts": {
   "start": "node backend/server.js",
   "test": "echo \"No tests configured\""
-}
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/monika2206-ui/EmployeeManagementApp.git"
