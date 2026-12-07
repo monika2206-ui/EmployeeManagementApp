@@ -3,6 +3,12 @@ const cors = require('cors');
 const app = express();
 const db = require('./db');
 const PORT = process.env.PORT || 3000;
+app.use(cors({
+    origin: [
+        "http://127.0.0.1:5500",
+        "https://monika2206-ui.github.io"
+    ]
+}));
 //Allow backend to read json data
 app.use(express.json());
 app.use(cors({
