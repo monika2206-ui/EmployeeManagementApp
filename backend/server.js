@@ -11,9 +11,7 @@ app.use(cors({
 }));
 //Allow backend to read json data
 app.use(express.json());
-app.use(cors({
-    origin: 'http://127.0.0.1:5500'
-}));
+
 //GET API - Check if server is running
 app.get("/", (req, res) => {
     res.send("Employee Management System Backend is running");
