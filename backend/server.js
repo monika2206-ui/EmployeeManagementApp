@@ -6,10 +6,12 @@ const PORT = process.env.PORT || 3000;
 app.use(cors({
     origin: [
         "http://127.0.0.1:5500",
+        "http://localhost:5173",
         "https://monika2206-ui.github.io"
     ]
 }));
-//Allow backend to read json data
+
+// Allow backend to read JSON data
 app.use(express.json());
 
 //GET API - Check if server is running
